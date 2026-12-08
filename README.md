@@ -12,4 +12,6 @@
 
 ## Тема 6. [Невзвешенные графы, DFS и BFS](topic%20six%20-%20graphs,%20DFS%20and%20BFS) - [Условия](topic%20six%20-%20graphs,%20DFS%20and%20BFS/README.md)
 
+## Тема 7. [Взвешенные графы. Алгоритмы Дейкстры и Флойда](topic%20seven%20-%weighted%20graph) - [Условия](topic%20seven%20-%weighted%20graph/README.md)
+
 ## [Курсовая работа Рыжова и Баженовы](coursework) - [Пояснительная записка](coursework/explanatory_note/Kursovaya_rabota.docx)
